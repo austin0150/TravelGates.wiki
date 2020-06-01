@@ -1,4 +1,6 @@
-Welcome to the TravelGates wiki!  
+# Welcome to the TravelGates wiki!  
+
+![LOGO](https://github.com/austin0150/TravelGates/blob/master/images/ForgeLogo.png)
   
 The goal of this wiki is to explain how to use the TravelGates mod and give some insight to it's design.
 
